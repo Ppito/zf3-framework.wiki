@@ -1,7 +1,7 @@
 Module front de gestion du menu de navigation.
 
 # Configurations
-- [TemplateManager](templatemanager-description) - configuration du menu `Pirorité : 1000 / Position : Navbar`
+- [TemplateManager](templatemanager-description) - configuration du menu `Priorité : 1000 / Position : Navbar`
 - service_manager/factory - enregistrement des services
 - view_manager - définition des templates utilisé par le module
 
