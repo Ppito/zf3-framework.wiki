@@ -53,4 +53,4 @@ Ces 2 Helper fonctionnent respectivement comme __[HeadScript](https://docs.zendf
 __TemplateManager__ utilise le système [d'EventManager](https://docs.zendframework.com/zend-eventmanager/) de Zend Framework 3 et plus particulièrement au [MvcEvent](https://docs.zendframework.com/zend-mvc/mvc-event/).<br>
 Au chargement du Module, celui-ci attache son traitement sur l'event [MvcEvent::EVENT_RENDER](https://docs.zendframework.com/zend-mvc/mvc-event/#mvceventevent_render-render), évènement est exécuté juste avant le rendu de la `Vue` et qui permet de faire des traitements __après__ le dispatcher de l'application (les différents controller).
 
-Lors de l'invocation de l'event, le système va pré-processer les différents modules pour y stocker les différents rendu qui seront alors affiché lors de l'appel de la fonction `Twig` [tm_getModule](twig-extension-module-description#fonction-tm_getmodule).
+Lors de l'invocation de l'event, le système va pré-processer les différents modules pour y stocker les différents rendu qui seront alors affiché lors de l'appel de la fonction `Twig` [tm_getModule](twig-extension-module-description#fonction--tm_getmodule).
